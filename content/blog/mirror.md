@@ -10,7 +10,7 @@ display_published = true
 author = "Azalea Colburn"
 +++
 
-when the darkness cleared  
+when the dark cleared  
 and through the glass  
 i saw her tears  
 
