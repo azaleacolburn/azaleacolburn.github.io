@@ -6,7 +6,7 @@ draft = false
 tags = ["poetry", "imagist"]
 [extra]
 toc = true
-display_published = false
+display_published = true
 author = "Azalea Colburn"
 +++
 
